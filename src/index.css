@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-bento-bg: #0b0e14;
+  --color-bento-card: #161b22;
+  --color-bento-border: #30363d;
+  --color-bento-text: #c9d1d9;
+  --color-bento-accent: #58a6ff;
+  --color-bento-success: #3fb950;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bento-bg text-bento-text antialiased overflow-hidden;
+  }
+}
+
+.bento-card {
+  @apply bg-bento-card border border-bento-border rounded-2xl p-5 flex flex-col overflow-hidden transition-all duration-300;
+}
+
+.bento-title {
+  @apply text-[10px] font-bold uppercase tracking-widest text-zinc-500 mb-4 flex justify-between items-center;
+}

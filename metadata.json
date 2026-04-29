@@ -1,0 +1,6 @@
+{
+  "name": "GestureFlow - Virtual Mouse",
+  "description": "A web-based virtual mouse controlled by hand gestures using MediaPipe tracking.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
